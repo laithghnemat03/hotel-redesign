@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Washington Mayfair | Luxury Hotel in London</title>
+    <meta name="description" content="Experience unparalleled luxury at The Washington Mayfair Hotel, located in the heart of London. Book your stay today.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="logo">Washington Mayfair</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#rooms">Rooms & Suites</a></li>
+            <li><a href="#dining">Dining</a></li>
+            <li><a href="#location">Location</a></li>
+            <li><a href="#offers">Special Offers</a></li>
+        </ul>
+        <button class="btn-primary">Book Now</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <img src="assets/hero_lobby.png" alt="Luxurious lobby of The Washington Mayfair" class="hero-img">
+        <div class="hero-content">
+            <h1>Timeless Elegance in Mayfair</h1>
+            <p>Discover a luxury retreat in the heart of London, where historic charm meets modern sophistication.</p>
+        </div>
+    </section>
+
+    <!-- Booking Widget -->
+    <div class="booking-widget-wrapper">
+        <div class="booking-widget">
+            <div class="booking-field">
+                <label for="checkin">Check-in</label>
+                <input type="date" id="checkin" name="checkin">
+            </div>
+            <div class="booking-field">
+                <label for="checkout">Check-out</label>
+                <input type="date" id="checkout" name="checkout">
+            </div>
+            <div class="booking-field">
+                <label for="guests">Guests</label>
+                <select id="guests" name="guests">
+                    <option value="1">1 Adult</option>
+                    <option value="2" selected>2 Adults</option>
+                    <option value="3">3 Adults</option>
+                    <option value="4">2 Adults, 1 Child</option>
+                </select>
+            </div>
+            <button class="btn-primary" style="padding: 15px 30px;">Check Availability</button>
+        </div>
+    </div>
+
+    <!-- Featured Rooms Section -->
+    <section id="rooms">
+        <div class="section-header">
+            <h2>Luxurious Accommodations</h2>
+            <p>Retreat to our beautifully appointed rooms and suites, designed for ultimate comfort and tranquility in the bustling city.</p>
+        </div>
+        
+        <div class="rooms-grid">
+            <!-- Room 1 -->
+            <div class="room-card">
+                <div class="room-img-wrapper">
+                    <img src="assets/classic_double.png" alt="Classic Double Room">
+                </div>
+                <div class="room-details">
+                    <h3 class="room-title">Classic Double</h3>
+                    <p class="room-desc">An elegant and cozy sanctuary featuring a plush double bed, perfect for couples exploring the city.</p>
+                    <div class="room-features">
+                        <span>📶 Free Wi-Fi</span>
+                        <span>🥐 Breakfast</span>
+                        <span>📺 Smart TV</span>
+                    </div>
+                    <div class="room-footer">
+                        <div class="room-price">£235 <span>/ night</span></div>
+                        <a href="#" class="btn-text">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Room 2 -->
+            <div class="room-card">
+                <div class="room-img-wrapper">
+                    <img src="assets/suite_room.png" alt="Master Suite">
+                </div>
+                <div class="room-details">
+                    <h3 class="room-title">Master Suite</h3>
+                    <p class="room-desc">Experience unparalleled luxury with a spacious separate living area, king-size bed, and premium amenities.</p>
+                    <div class="room-features">
+                        <span>📶 Free Wi-Fi</span>
+                        <span>🥐 Breakfast</span>
+                        <span>🛁 Spa Bath</span>
+                    </div>
+                    <div class="room-footer">
+                        <div class="room-price">£550 <span>/ night</span></div>
+                        <a href="#" class="btn-text">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>The Washington Mayfair</h3>
+                <p>5 Curzon Street<br>Mayfair, London<br>Greater London, W1J 5HE</p>
+                <p style="margin-top: 15px;">T: + 44 (0) 20 7499 7000<br>E: info@washington-mayfair.co.uk</p>
+            </div>
+            <div class="footer-col">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="#rooms">Rooms & Suites</a></li>
+                    <li><a href="#dining">Dining</a></li>
+                    <li><a href="#location">Location</a></li>
+                    <li><a href="#offers">Special Offers</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Cookie Settings</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p>Sign up to receive exclusive offers and news.</p>
+                <div style="display: flex; margin-top: 15px;">
+                    <input type="email" placeholder="Your email address" style="padding: 10px; background: rgba(255,255,255,0.1); border: none; color: white; border-radius: 4px 0 0 4px; outline: none; width: 100%;">
+                    <button class="btn-primary" style="border-radius: 0 4px 4px 0; padding: 10px 15px;">→</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Washington Mayfair Hotel. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
